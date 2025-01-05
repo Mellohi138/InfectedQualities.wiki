@@ -7,6 +7,9 @@ A unique take on corruption and crimson pylons, in the sense that they are one. 
 
 Pylon of night is comptable with most of the evil biomes added by other mods, such as Contagion from ExxoAvalon, or Riven Hive and Defiled Wastelands from TerrariaOrigins.
 
+![Pylon of Night](https://github.com/user-attachments/assets/67bd9028-c073-4d83-8d18-7f4c6a7656db)
+
+
 ### Key of Naught
 A biome key to summon the evil biome that wasn't chosen upon world creation.
 The recipe is the same as a key of night, except crafted inside a graveyard.
