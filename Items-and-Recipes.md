@@ -9,7 +9,6 @@ Pylon of night is comptable with most of the evil biomes added by other mods, su
 
 ![Pylon of Night](https://github.com/user-attachments/assets/67bd9028-c073-4d83-8d18-7f4c6a7656db)
 
-
 ### Key of Naught
 A biome key to summon the evil biome that wasn't chosen upon world creation.
 The recipe is the same as a key of night, except crafted inside a graveyard.
