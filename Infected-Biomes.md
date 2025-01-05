@@ -1,4 +1,3 @@
-# Infected Biomes Feature
 The main meat and bones of the mod, and as such, is where most of the content resides.
 
 The main idea of the mod is to take the biomes that get infected by the.. infections, and fuse them into a new biome that makes sure content from both the original biome and the infected biome can be obtained, along with unique items, npcs, and interactions. Everything added by this feature is listed down bellow.
