@@ -1,4 +1,3 @@
-# Overview
 I mostly try to add items that are few but effective. And try to stay faithful to the vanilla philosophy that is "Corruption-Crimson exchanges are done inside a graveyard", perhaps bend it a little, extend it to hallow as well, but that is about it.
 
 ## Items
