@@ -10,4 +10,4 @@ A pretty self-explanatory feature, evil biome spreading completely stops, no exc
 A bizzare, but useful feature. This basically disables the system npcs use to determine if they are inside an evil biome when looking for a house. This results in NPCs being able to live inside evil biomes with low happiness.
 
 ### Demon Altar Infection Spawning
-The notorious feature that was removed in 1.4.4, where breaking an altar would result in a 66% chance to spawn an infected stone in a random spot in the world. Since this mod has features that make the evil biomes more tolerable, this should be a lesses threat.
+The notorious feature that was removed in 1.4.4, where breaking an altar would result in a 66% chance to spawn an infected stone in a random spot in the world. Since this mod has features that make the evil biomes more tolerable, this should be a lesser threat.
