@@ -8,3 +8,5 @@
 ## [Misc. Changes.](https://github.com/Mellohi138/InfectedQualities/wiki/Misc.-Changes)
 
 ## [Mod Compability](https://github.com/Mellohi138/InfectedQualities/wiki/Mod-Compability)
+
+## [Experimental Features](https://github.com/Mellohi138/InfectedQualities/wiki/Experimental-Features)
