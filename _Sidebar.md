@@ -24,4 +24,5 @@
 
 ### Other stuff
 * [Mod Compability](https://github.com/Mellohi138/InfectedQualities/wiki/Mod-Compability)
+* [Mod Calls](https://github.com/Mellohi138/InfectedQualities/wiki/Mod-Calls)
 * [Misc. Changes.](https://github.com/Mellohi138/InfectedQualities/wiki/Misc.-Changes)
