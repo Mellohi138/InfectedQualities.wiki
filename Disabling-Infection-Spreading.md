@@ -1,0 +1,1 @@
+A pretty self-explanatory feature, evil biome spreading completely stops, no exceptions. If a mod that adds spreading is coded right, it should be compatible with this feature.
