@@ -1,3 +1,7 @@
+A page dedicated for all the calls in the mod. This page has nothing to do with you if you're not a modder.
+
+***
+
 `Mod.Call("ZoneCorruptJungle", player);` --> Checks if the player is inside a `InfectedQualities.Content.Biomes.CorruptJungle` biome, returning a `bool`.
 
 `player` is the `Terraria.Player` thats going to be checked to see if it's in the biome.
