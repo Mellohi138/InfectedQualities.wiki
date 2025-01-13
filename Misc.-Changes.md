@@ -13,3 +13,5 @@ Features here are not configurable.
 * Infected grass no longer spreads pre* hardmode, and they no longer spread over each other.
 * Infected walls now spread their respective infection.
 * Chlorophyte now prevents hallow from spreading.
+* Shiverthorn no longer grows on corrupt and crimson ice, growing deathweed instead. (Only if infected biomes config is enabled)
+* Chlorophyte no longer prevents infections from spreading pre-plantera. (Only if infected biomes config is enabled)
