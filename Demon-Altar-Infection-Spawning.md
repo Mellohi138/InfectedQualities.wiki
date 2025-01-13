@@ -1,0 +1,1 @@
+The notorious feature that was removed in 1.4.4, where breaking an altar would result in a 66% chance to spawn an infected stone in a random spot in the world. Since this mod has features that make the evil biomes more tolerable, this should be a lesser threat.
