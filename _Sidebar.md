@@ -1,5 +1,6 @@
 ### Main Features
-* [Infected Biomes](https://github.com/Mellohi138/InfectedQualities/wiki/Infected-Biomes)
+* [Infected Jungles](https://github.com/Mellohi138/InfectedQualities/wiki/Infected-Jungle)
+* [Infected Snow Blocks](https://github.com/Mellohi138/InfectedQualities/wiki/Infected-Snow-Blocks)
 * [Infected Mosses and Gemstones](https://github.com/Mellohi138/InfectedQualities/wiki/Infected-Mosses-and-Gemstones)
 * [Biome Sight Wall Highlighting](https://github.com/Mellohi138/InfectedQualities/wiki/Infected-Wall-Highlighting)
 ***
