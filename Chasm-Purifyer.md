@@ -1,0 +1,1 @@
+After the wall of flesh is defeated, and before the hardmode evils and hallow start to generate, a new world generator is activated where it purifies the entire world from the surface to the top of the underworld. This results in the corruption and crimson chasms to be cleansed, but the evil biomes still remaining in that V-shape.
