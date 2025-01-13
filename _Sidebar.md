@@ -1,12 +1,17 @@
-## Main Features
-* ### [Infected Biomes](https://github.com/Mellohi138/InfectedQualities/wiki/Infected-Biomes)
-* ### [Infected Mosses and Gemstones](https://github.com/Mellohi138/InfectedQualities/wiki/Infected-Mosses-and-Gemstones)
-* ### [Biome Sight Wall Highlighting](https://github.com/Mellohi138/InfectedQualities/wiki/Infected-Wall-Highlighting)
+### Main Features
+* [Infected Biomes](https://github.com/Mellohi138/InfectedQualities/wiki/Infected-Biomes)
+* [Infected Mosses and Gemstones](https://github.com/Mellohi138/InfectedQualities/wiki/Infected-Mosses-and-Gemstones)
+* [Biome Sight Wall Highlighting](https://github.com/Mellohi138/InfectedQualities/wiki/Infected-Wall-Highlighting)
+***
+### Items and Recipes
+* [Divine Powder](https://github.com/Mellohi138/InfectedQualities/wiki/Divine-Powder)
+* [Key of Naught](https://github.com/Mellohi138/InfectedQualities/wiki/Key-of-Naught)
+* [Pylon of Night](https://github.com/Mellohi138/InfectedQualities/wiki/Pylon-of-Night)
+* [Recipe Changes](https://github.com/Mellohi138/InfectedQualities/wiki/Recipe-Changes)
+***
+### [Misc. Changes.](https://github.com/Mellohi138/InfectedQualities/wiki/Misc.-Changes)
 
-## [Items and Recipe Changes](https://github.com/Mellohi138/InfectedQualities/wiki/Items-and-Recipes)
-
-## [Misc. Changes.](https://github.com/Mellohi138/InfectedQualities/wiki/Misc.-Changes)
-
-## [Mod Compability](https://github.com/Mellohi138/InfectedQualities/wiki/Mod-Compability)
-
-## [Experimental Features](https://github.com/Mellohi138/InfectedQualities/wiki/Experimental-Features)
+### Experimental Features
+* [Experimental Features](https://github.com/Mellohi138/InfectedQualities/wiki/Experimental-Features)
+***
+### [Mod Compability](https://github.com/Mellohi138/InfectedQualities/wiki/Mod-Compability)
