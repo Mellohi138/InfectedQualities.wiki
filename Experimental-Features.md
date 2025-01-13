@@ -11,4 +11,3 @@ A bizzare, but useful feature. This basically disables the system npcs use to de
 
 ### Demon Altar Infection Spawning
 The notorious feature that was removed in 1.4.4, where breaking an altar would result in a 66% chance to spawn an infected stone in a random spot in the world. Since this mod has features that make the evil biomes more tolerable, this should be a lesser threat.
-Other mods can also add their altar and evil block to spawn in using `Mod.Call("SetDemonAltarBlock", altarTileID, stoneTileID)`;
