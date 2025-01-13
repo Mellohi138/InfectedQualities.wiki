@@ -1,5 +1,7 @@
 A page dedicated for all the calls in the mod. This page has nothing to do with you if you're not a modder.
 
+Make sure to match what the mod call requests, if it wants an `ushort` and you assign an `int` it's not going to recognize it and throw an exception.
+
 ***
 
 `Mod.Call("ZoneCorruptJungle", player);` --> Checks if the player is inside a `InfectedQualities.Content.Biomes.CorruptJungle` biome, returning a `bool`.
