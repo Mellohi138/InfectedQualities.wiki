@@ -1,0 +1,1 @@
+A bizzare, but useful feature. This basically disables the system npcs use to determine if they are inside an evil biome when looking for a house. This results in NPCs being able to live inside evil biomes with low happiness.
