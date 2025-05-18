@@ -6,7 +6,7 @@ Corrupt, and crimson jungle grass now count as jungle blocks, which in turn mean
 
 Plantera bulbs, life fruit, and jungle spores now grow on infected jungle grasses, with new designs for all of them except for jungle spores.
 
-Hallowed jungle grass is added, and a hallowed jungle biome along with it. Normally, the jungle music plays in the biome but that can be changed in the client config.
+Hallowed jungle grass is added, and a hallowed jungle biome along with it. Normally, the hallow music plays in the biome but that can be disabled in the config.
 
 ![Corrupt Jungle](https://github.com/user-attachments/assets/97c4720b-d91c-4b10-83d7-6ddbe99141d5)
 ![Crimson Jungle](https://github.com/user-attachments/assets/bc9d2bfd-1310-4416-9cf1-953f5a073cd0)
