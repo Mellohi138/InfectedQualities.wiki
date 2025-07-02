@@ -26,7 +26,6 @@ Unless outright stated, all mods in the list should be compatible. This list is 
 
 ### Alternatives Library
 * The way the mod uses to generate it's hardmode has clashes with this mod, in the sense that the corruption and hallow tiles of Infected Qualities would spawn in when it shouldn't have. I tried my best to resolve this issue.
-* Powder and solution interactions are slightly broken. Functional, but slightly broken.
 
 ### TWAILA
 * Hallowed trees(both snow and jungle) look off when viewed through the mod.
