@@ -1,6 +1,5 @@
 Features here are not configurable. 
 
-* Corrupt plants now spread corruption.
 * Crimson plants now count as crimson biome blocks.
 * Infected vines now count towards their respective biome blocks.
 * Infected plants, vines, and thorns no longer count towards the Dryad world status calcuations, to fix the precentage being off.
